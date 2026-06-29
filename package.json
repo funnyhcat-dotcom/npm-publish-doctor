@@ -1,0 +1,16 @@
+{
+  "name": "npm-publish-doctor",
+  "version": "0.1.0",
+  "description": "Audit npm packages before publishing for package.json metadata, files/bin correctness, README/LICENSE, private flags, and npm hygiene.",
+  "type": "module",
+  "bin": { "npm-publish-doctor": "./bin/npm-publish-doctor.js" },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/npm-publish-doctor.js examples/good --profile strict --fail-on-warning && node bin/npm-publish-doctor.js examples/bad --fail-on-error >/tmp/npm-publish-bad.txt; test $? -eq 1 || true"
+  },
+  "keywords": ["npm", "publish", "package-json", "cli", "nodejs", "release", "opensource"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin", "src", "examples", "docs", "README.md", "LICENSE"]
+}

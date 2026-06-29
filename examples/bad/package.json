@@ -1,0 +1,7 @@
+{
+  "name": "Bad Name",
+  "version": "1",
+  "private": true,
+  "bin": { "bad": "bin/missing.js" },
+  "files": ["src"]
+}
